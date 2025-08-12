@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SkillsProfile>
+  <Name>Dipti Dey</Name>
+  <ProfessionalSummary>ISTQB-certified QA professional with 10 years of experience in automation and manual testing across healthcare, retail, insurance, and education domains.</ProfessionalSummary>
+
+  <SkillCategories>
+    <AutomationTools>
+      <Tool>Selenium (Python)</Tool>
+      <Tool>Selenide</Tool>
+      <Tool>Jenkins</Tool>
+      <Tool>Lambda Test</Tool>
+      <Tool>LoadRunner</Tool>
+      <Tool>Postman (JavaScript)</Tool>
+      <Tool>JMeter</Tool>
+    </AutomationTools>
+
+    <BugTrackingAndTestManagement>
+      <Tool>Bugzilla</Tool>
+      <Tool>Jira</Tool>
+      <Tool>Quality Center</Tool>
+      <Tool>Confluence</Tool>
+    </BugTrackingAndTestManagement>
+
+    <TestingTypes>
+      <Type>Automation Testing</Type>
+      <Type>API Testing</Type>
+      <Type>System Integration Testing</Type>
+      <Type>Regression Testing</Type>
+      <Type>Sanity/Smoke Testing</Type>
+      <Type>Cross-browser Testing</Type>
+      <Type>Cross-platform Testing</Type>
+      <Type>Android App Testing</Type>
+      <Type>POS Testing</Type>
+    </TestingTypes>
+
+    <TestPlanningAndExecution>
+      <Competency>Test Strategy</Competency>
+      <Competency>Planning</Competency>
+      <Competency>Test Case Design & Execution</Competency>
+      <Competency>Defect Reporting & Supervising</Competency>
+    </TestPlanningAndExecution>
+
+    <DatabaseAndScripting>
+      <Skill>PL/SQL Developer</Skill>
+      <Skill>Putty Terminal</Skill>
+      <Skill>SQL</Skill>
+      <Skill>Python scripting</Skill>
+      <Skill>JavaScript</Skill>
+    </DatabaseAndScripting>
+
+    <CloudAndPlatforms>
+      <Platform>Azure Cloud</Platform>
+    </CloudAndPlatforms>
+
+    <DevelopmentAndCollaboration>
+      <Skill>Agile Scrum</Skill>
+      <Skill>MS Office</Skill>
+      <Skill>Teams</Skill>
+      <Skill>Slack</Skill>
+      <Skill>GIT & GitHub</Skill>
+    </DevelopmentAndCollaboration>
+
+    <AdditionalSkills>
+      <Skill>Presentation Skills</Skill>
+      <Skill>Project Management</Skill>
+      <Skill>Client Communication & Reporting</Skill>
+      <Skill>Test Metrics & Status Reporting</Skill>
+    </AdditionalSkills>
+  </SkillCategories>
+</SkillsProfile>
